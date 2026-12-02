@@ -1,3 +1,4 @@
+document.documentElement.classList.add('js-ok');
 /* ===== Replace these with real waitlist pages when they exist (leave "" to collect by email) ===== */
 const WAITLIST={"C-Ride":"","Seatio":""};
 const CONTACT="info@albacorre.com";
